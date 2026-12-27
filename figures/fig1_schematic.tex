@@ -1,0 +1,38 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[scale=1.25,>=Latex]
+% upstream and downstream contact discontinuities
+\draw[very thick] (0,0) -- (0,-3.3) node[below,font=\small] {CD$_0$};
+\draw[very thick] (0,0) -- (1.50,2.00) node[right,font=\small] {CD};
+% shock 1 -> 2
+\draw[very thick,red!65!black] (0,0) -- (1.80,0.25);
+\node[font=\small,red!65!black] at (1.62,0.10) {shock (1$\to$2)};
+% fan 4 -> 3
+\fill[blue!12] (0,0) -- (-0.65,-1.65) -- (-1.25,-0.60) -- cycle;
+\draw[dashed,blue!55!black] (0,0) -- (-0.65,-1.65);
+\draw[dashed,blue!55!black] (0,0) -- (-0.95,-1.10);
+\draw[dashed,blue!55!black] (0,0) -- (-1.25,-0.60);
+\node[font=\small,blue!55!black] at (-1.40,-0.78) {fan (4$\to$3)};
+% regions and Mach labels
+\node[font=\small] at (0.55,-1.65) {1};
+\node[font=\small] at (0.92,1.02) {2};
+\node[font=\small] at (0.30,1.20) {3};
+\node[font=\small] at (-0.70,-1.70) {4};
+% flow arrows
+\draw[->,thin] (0.42,-1.35) -- (0.42,-0.78);
+\draw[->,thin] (0.98,0.55) -- (1.15,0.88);
+\draw[->,thin] (-0.50,-0.78) -- (-0.50,-1.35);
+\draw[->,thin] (-0.68,0.52) -- (-0.82,0.22);
+% deflection angle
+\draw (0,0) ++(90:0.72) arc[start angle=90,end angle=54,radius=0.72];
+\node[font=\small] at (0.34,0.98) {$\theta$};
+% kink speed label
+\node[font=\small,anchor=west] at (0.08,-0.65) {kink speed $s$};
+% matching statement
+\node[font=\small,anchor=west] at (2.15,1.50) {$p_2=p_3$};
+\node[font=\small,anchor=west] at (2.15,1.15) {$\theta_2=\theta_3=\theta$};
+\node[font=\small,anchor=west] at (1.95,-1.55) {$M_1=M-s,\quad M_4=M+s$};
+\end{tikzpicture}
+\end{document}

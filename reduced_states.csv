@@ -1,0 +1,4 @@
+eos,Tr,pr,rhor,Gamma,phase_or_region
+vdW_B,1.0100,1.0240,0.8333,-0.5043,supercritical
+D6_HEOS,0.9905,0.9124,0.5955,-0.2286,single-phase vapour (5)
+D5_HEOS,0.9870,0.8900,0.5232,-0.0906,single-phase vapour (5)
