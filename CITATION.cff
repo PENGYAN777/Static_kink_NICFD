@@ -7,7 +7,7 @@ authors:
     given-names: Peng
     email: "2026011527@aiit.edu.cn"
     affiliation: "School of Electrical and Electronic Engineering, Anhui Institute of Information Technology, Wuhu 241100, China"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-27"
 license: "MIT"
 url: "https://github.com/PENGYAN777/Static_kink_NICFD"

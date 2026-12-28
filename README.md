@@ -11,7 +11,7 @@ scripts remain valid.
 ## Version
 
 - Repository: `https://github.com/PENGYAN777/Static_kink_NICFD`
-- Tag: `v1.0.0`
+- Tag: `v1.0.1`
 
 ## Figure and table map
 
