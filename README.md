@@ -1,4 +1,6 @@
-# Data and code for the JFM manuscript: static Part I
+# Data and code for the JFM kink-mode study
+
+> **v2.0.0**: the JFM resubmission data (real-fluid compound branch and high-$s$ stability windows) are in [`JFM_resubmission_2026/`](JFM_resubmission_2026/README.md). Tag `v1.0.1` remains the original static Part I release.
 
 This repository contains the data, Python scripts and final figure files for the
 JFM manuscript "Nonlinear kink modes of the Kelvin--Helmholtz instability in

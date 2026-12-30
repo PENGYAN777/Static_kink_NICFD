@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use these data or code, please cite the accompanying JFM manuscript and this repository."
 type: software
-title: "Data and code for: Nonlinear kink modes of the Kelvin-Helmholtz instability in BZT fluids: rarefaction shocks and fan-family branches (static Part I)"
+title: "Data and code for: Real-fluid compound waves and a stability window for nonclassical kink modes in BZT fluids"
 authors:
   - family-names: Yan
     given-names: Peng
     email: "2026011527@aiit.edu.cn"
     affiliation: "School of Electrical and Electronic Engineering, Anhui Institute of Information Technology, Wuhu 241100, China"
-version: "1.0.1"
-date-released: "2026-12-27"
+version: "2.0.0"
+date-released: "2026-12-31"
 license: "MIT"
 url: "https://github.com/PENGYAN777/Static_kink_NICFD"
 repository-code: "https://github.com/PENGYAN777/Static_kink_NICFD"
@@ -18,4 +18,6 @@ keywords:
   - Bethe-Zel'dovich-Thompson fluids
   - rarefaction shocks
   - fan-family branches
-abstract: "Data and Python scripts for the static kink-mode branches of the Kelvin-Helmholtz instability in BZT fluids."
+  - compound waves
+  - stability windows
+abstract: "Data and Python scripts for the real-fluid compound branch and the high-s stability windows of nonclassical kink modes in BZT fluids."
